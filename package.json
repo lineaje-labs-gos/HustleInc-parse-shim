@@ -28,5 +28,11 @@
   ],
   "dependencies": {
     "parse": ">= 1.6.0"
+  },
+  "overrides": {
+    "ws": ">=8.21.3"
+  },
+  "resolutions": {
+    "ws": ">=8.21.3"
   }
 }
