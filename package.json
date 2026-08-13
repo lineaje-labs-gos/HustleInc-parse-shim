@@ -1,6 +1,6 @@
 {
   "name": "parse-shim",
-  "version": "1.0.5",
+  "version": "1.0.6-lineaje-01",
   "description": "Requires the right version of Parse JS SDK for a particular platform",
   "main": "parse-shim.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/HustleInc/parse-shim"
+    "url": "https://github.com/lineaje-labs-gos/HustleInc-parse-shim"
   },
   "keywords": [
     "parse",
@@ -20,6 +20,12 @@
   ],
   "author": "Tyler Brock",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "dependencies": {
     "parse": ">= 1.6.0"
   }
